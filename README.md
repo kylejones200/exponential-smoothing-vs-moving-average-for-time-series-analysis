@@ -11,14 +11,7 @@ Let's explore the differences between these approaches and their weighting schem
 
 A moving average (MA) smooths a time series by averaging a fixed number (N) of past observations. In a simple moving average:
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
